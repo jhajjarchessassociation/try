@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO Meta Tags -->
+    <title>Tournament Calendar | Jhajjar Chess Association</title>
+    <meta name="description"
+        content="Upcoming chess tournaments in Jhajjar and Haryana. Register for district and state championships. Stay updated with the official JCA calendar.">
+    <meta name="keywords"
+        content="Chess Calendar, Jhajjar Tournaments, Haryana Chess Schedule, Chess Registration, Upcoming Chess Events">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://jhajjarchess.com/calendar.html">
+
+    <!-- Favicon -->
+    <link rel="icon" href="logo.png" type="image/png">
+    <link rel="apple-touch-icon" href="logo.png">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Tournament Calendar | Jhajjar Chess Association">
+    <meta property="og:description" content="Check out upcoming chess tournaments in Jhajjar. Register now!">
+    <meta property="og:image" content="https://jhajjarchess.com/logo.png">
+    <meta property="og:url" content="https://jhajjarchess.com/calendar.html">
+
+    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/custom.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+</head>
+
+<body class="luxury-dark-theme">
+
+    <div class="cursor-follower"></div>
+
+    <!-- Header -->
+    <header class="glass-header">
+        <div class="container navbar">
+            <a href="index.html" class="logo">
+                <img src="logo.png" alt="JCA Logo">
+                Jhajjar Chess Association
+            </a>
+            <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="calendar.html" class="active">Tournaments</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="top-players.html">Top Talents</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <!DOCTYPE html>
+    <html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+        <!-- SEO Meta Tags -->
+        <title>Tournament Calendar | Jhajjar Chess Association</title>
+        <meta name="description"
+            content="Upcoming chess tournaments in Jhajjar and Haryana. Register for district and state championships. Stay updated with the official JCA calendar.">
+        <meta name="keywords"
+            content="Chess Calendar, Jhajjar Tournaments, Haryana Chess Schedule, Chess Registration, Upcoming Chess Events">
+        <meta name="robots" content="index, follow">
+        <link rel="canonical" href="https://jhajjarchess.com/calendar.html">
+
+        <!-- Favicon -->
+        <link rel="icon" href="logo.png" type="image/png">
+        <link rel="apple-touch-icon" href="logo.png">
+
+        <!-- Open Graph -->
+        <meta property="og:title" content="Tournament Calendar | Jhajjar Chess Association">
+        <meta property="og:description" content="Check out upcoming chess tournaments in Jhajjar. Register now!">
+        <meta property="og:image" content="https://jhajjarchess.com/logo.png">
+        <meta property="og:url" content="https://jhajjarchess.com/calendar.html">
+
+        <link rel="stylesheet" href="css/style.css?v=3">
+        <link rel="stylesheet" href="css/custom.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+        <!-- GSAP -->
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    </head>
+
+    <body class="luxury-dark-theme">
+
+        <div class="cursor-follower"></div>
+
+        <!-- Header -->
+        <header class="glass-header">
+            <div class="container navbar">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="JCA Logo">
+                    Jhajjar Chess Association
+                </a>
+                <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="calendar.html" class="active">Tournaments</a></li>
+                        <li><a href="results.html">Results</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="top-players.html">Top Talents</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Page Header -->
+        <section class="section-padding" style="padding-top: 150px;">
+            <div class="container text-center">
+                <h1 class="glitch-text" style="font-size: 4rem;">TOURNAMENT <span class="text-gold">CALENDAR</span></h1>
+                <p style="color: var(--text-muted); font-size: 1.2rem;">Mark your dates for the upcoming battles.</p>
+            </div>
+        </section>
+
+        <!-- Tournaments Grid -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="grid-3" id="tournament-grid">
+                    <p style="color: var(--text-muted); text-align: center; grid-column: 1/-1;">Loading tournaments...
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h3>Jhajjar Chess Association</h3>
+                        <p>Empowering minds through the royal game. <br>
+                            <a href="https://www.haryanachess.com" target="_blank"
+                                style="color: var(--primary-gold); text-decoration: none; font-weight: bold;">
+                                <i class="fa-solid fa-link"></i> Affiliated with Haryana Chess Association
+                            </a>
+                        </p>
+                        <div class="footer-social">
+                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul class="footer-links">
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Us</a></li>
+                            <li><a href="calendar.html">Tournaments</a></li>
+                            <li><a href="results.html">Results</a></li>
+                            <li><a href="gallery.html">Gallery</a></li>
+                            <li><a href="top-players.html">Top Talents</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contact Info</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> House No. 77/2, Ward no. 6, Mohalla teela, JHAJJAR
+                            124103</p>
+                        <p><i class="fa-solid fa-envelope"></i> chessassociation.jhajjar@gmail.com</p>
+                        <p><i class="fa-solid fa-phone"></i> +91 9416273230</p>
+                    </div>
+                </div>
+
+                <!-- Developer Credits -->
+                <div
+                    style="margin-top: 40px; padding-top: 30px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center;">
+                    <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">
+                        Developed by</p>
+                    <h4
+                        style="color: var(--primary-gold); font-size: 1.2rem; margin-bottom: 15px; letter-spacing: 2px;">
+                        WEBXDEVELOPER</h4>
+                    <div
+                        style="display: flex; justify-content: center; gap: 30px; flex-wrap: wrap; color: var(--text-muted); font-size: 0.85rem;">
+                        <p><i class="fa-solid fa-phone" style="color: var(--primary-gold); margin-right: 5px;"></i> +91
+                            9911298836 | +91 8307136089</p>
+                        <p><i class="fa-solid fa-envelope" style="color: var(--primary-gold); margin-right: 5px;"></i>
+                            yasshmittal3@gmail.com | sukritikashyap0028@gmail.com</p>
+                    </div>
+                    <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 10px;">
+                        <i class="fa-solid fa-location-dot" style="color: var(--primary-gold); margin-right: 5px;"></i>
+                        BH-73 East Shalimar Bagh, Delhi - 110088
+                    </p>
+                </div>
+
+                <div class="copyright">
+                    <p>&copy; 2024 Jhajjar Chess Association. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="js/main.js"></script>
+
+        <!-- Firebase SDKs -->
+        <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+        <script src="js/firebase-config.js"></script>
+
+        <script>
+            document.addEventListener('DOMContentLoaded', () => {
+                const container = document.getElementById('tournament-grid');
+
+                db.collection("tournaments").orderBy("timestamp", "desc").get().then((querySnapshot) => {
+                    if (querySnapshot.empty) {
+                        container.innerHTML = '<p style="color: var(--text-muted); text-align: center; grid-column: 1/-1;">No upcoming tournaments found.</p>';
+                    } else {
+                        container.innerHTML = '';
+                        querySnapshot.forEach((doc) => {
+                            const t = doc.data();
+
+                            // Status Logic
+                            let statusBadge = '';
+                            const today = new Date();
+                            const tDate = new Date(t.date);
+
+                            if (tDate > today) {
+                                statusBadge = '<div class="news-date-badge" style="background: var(--primary-gold); color: #000;">OPEN</div>';
+                            } else {
+                                statusBadge = '<div class="news-date-badge" style="background: #333; color: #fff;">COMPLETED</div>';
+                            }
+
+                            container.innerHTML += `
+                            <div class="glass-card tournament-card">
+                                <div class="card-glow"></div>
+                                ${statusBadge}
+                                <h3 style="margin-top: 10px;">${t.name}</h3>
+                                <p><i class="fa-solid fa-calendar-days text-gold"></i> ${t.date}</p>
+                                <p><i class="fa-solid fa-location-dot text-gold"></i> ${t.location}</p>
+                                <p style="margin-top: 10px; font-size: 0.9rem;">${t.description}</p>
+                                <a href="${t.link || '#'}" class="btn btn-glass" style="margin-top: 15px; width: 100%; text-align: center;">Register Now</a>
+                            </div>
+                        `;
+                        });
+                    }
+                    if (typeof ScrollTrigger !== 'undefined') ScrollTrigger.refresh();
+                }).catch((error) => {
+                    console.error("Error loading tournaments: ", error);
+                    container.innerHTML = '<p style="color: red; text-align: center; grid-column: 1/-1;">Error loading tournaments.</p>';
+                });
+            });
+        </script>
+    </body>
+
+    </html>
